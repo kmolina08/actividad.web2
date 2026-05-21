@@ -1,0 +1,6 @@
+.seleccionado{
+    background-color: brown;
+    padding: 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}

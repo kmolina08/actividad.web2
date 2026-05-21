@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <h1>{{nombre}}</h1>
+   <h1>{{edad}}</h1>
+   <h1>{{ciudad}}</h1>
+   <h1>{{activo}}</h1>
+
+   <p [style.color]="activo ? 'green' : 'red' ">{{nombre}}</p>
+   <button (click)="toggle()">
+    {{activo ? 'desactivar' : 'activar'}}
+   </button>
+  <p [class.destacado]="destacado"(click)= "toggleDestacado()">
+     hacé click para destacarme
+  </p>
+   
+</body>
+</html>
